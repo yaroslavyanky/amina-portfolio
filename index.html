@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Сайт-визитка Амины Аюбовой с фотографиями из личного архива и контактами.">
+  <title>Амина Аюбова — городской фотодневник</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="feedback.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">К содержанию</a>
+  <header class="masthead">
+    <div class="wrap bar">
+      <a class="signature" href="#home">Амина Аюбова</a>
+      <nav aria-label="Разделы сайта">
+        <a href="#home">Главная</a>
+        <a href="#about">Обо мне</a>
+        <a href="#gallery">Галерея</a>
+        <a href="#contact">Контакты</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main">
+    <section id="home" class="hero wrap" aria-labelledby="title">
+      <div class="intro">
+        <p class="label">Личный фотодневник</p>
+        <h1 id="title">Амина<br>Аюбова</h1>
+        <p>Три фотографии из личного архива. Вечерняя Москва, прогулка на закате и кадр перед выходом.</p>
+        <a class="button" href="#gallery">Смотреть фотографии</a>
+      </div>
+      <figure class="cover">
+        <img src="moscow.webp" width="960" height="1280" alt="Вечерняя Красная площадь с видом на собор Василия Блаженного">
+        <figcaption>Москва после заката</figcaption>
+      </figure>
+    </section>
+    <section id="about" class="about wrap" aria-labelledby="about-title">
+      <h2 id="about-title">Обо мне</h2>
+      <div>
+        <p>Меня зовут Амина Аюбова, я учусь в ГУАП. Для этой визитки я собрала три кадра из личного архива. В первом — обычный момент перед выходом: куртка, шарф и отражение в зеркале. Второй остался после вечерней прогулки по Красной площади, когда фонари уже загорелись и в кадре стало больше тёплого света. На третьем — прогулка на закате и случайный кадр вдвоём.</p>
+        <p>Эти фотографии сделаны в разных местах, но у каждой есть своя маленькая история. Я расположила их рядом, чтобы показать, как меняется впечатление от кадра в зависимости от света и места. Ниже можно рассмотреть каждое фото целиком.</p>
+      </div>
+    </section>
+    <section id="gallery" class="gallery-section" aria-labelledby="gallery-title">
+      <div class="wrap">
+        <h2 id="gallery-title">Три кадра</h2>
+        <div class="gallery">
+          <figure>
+            <a href="reflection.webp" aria-label="Открыть фотографию «Перед выходом»"><img src="reflection.webp" width="960" height="1280" alt="Отражение в зеркале лифта" loading="lazy"></a>
+            <figcaption>Перед выходом</figcaption>
+          </figure>
+          <figure>
+            <a href="moscow.webp" aria-label="Открыть фотографию «Вечерняя Москва»"><img src="moscow.webp" width="960" height="1280" alt="Красная площадь после заката" loading="lazy"></a>
+            <figcaption>Вечерняя Москва</figcaption>
+          </figure>
+          <figure>
+            <a href="sunset.webp" aria-label="Открыть фотографию «Прогулка на закате»"><img src="sunset.webp" width="960" height="1280" alt="Две девушки на прогулке в свете заката" loading="lazy"></a>
+            <figcaption>Прогулка на закате</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+    <section id="contact" class="contact wrap" aria-labelledby="contact-title">
+      <div>
+        <h2 id="contact-title">Написать мне</h2>
+        <p>Можно написать напрямую или заполнить форму. Она откроет готовое письмо в твоём почтовом приложении.</p>
+        <p><a href="mailto:aminaaubovaau@icloud.com">aminaaubovaau@icloud.com</a><br>
+        <a href="tel:+79320991885">+7 (932) 099-18-85</a></p>
+      </div>
+      <form id="contact-form" data-email="aminaaubovaau@icloud.com" novalidate>
+        <label for="name">Имя</label>
+        <input id="name" name="name" autocomplete="name" required>
+        <label for="email">Email</label>
+        <input id="email" name="email" type="email" autocomplete="email" required>
+        <label for="message">Сообщение</label>
+        <textarea id="message" name="message" rows="4" required></textarea>
+        <button class="button" type="submit">Подготовить письмо</button>
+        <p id="contact-status" role="status" aria-live="polite"></p>
+      </form>
+    </section>
+  </main>
+  <footer>
+    <div class="wrap bar">
+      <p>Амина Аюбова, 2026. Все права защищены.</p>
+      <div class="social">
+        <a href="https://t.me/auaminx" aria-label="Telegram">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M22 3 2 11l6 2 2 6 3-4 5 4 4-16Zm-4 4-8 7-1 3-.8-4L18 7Z"/></svg>Telegram
+        </a>
+        <a href="https://vk.ru/auaminx" aria-label="ВКонтакте">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 5h4c.4 4.8 2.4 6.8 4 7V5h3.8v4c1.7-.2 3.4-2 4.1-4H22c-.6 2.4-2 4.1-3.7 5.3 1.7 1 3.5 2.8 4.2 5.7h-4.1c-.7-1.8-2.6-3.5-4.6-3.7V16h-.5C6.7 16 3 12.1 2 5Z"/></svg>ВКонтакте
+        </a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
